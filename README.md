@@ -41,6 +41,6 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 
 ## 🌟 About Me
 
-Hi there! I'm **Safaa EZ-ZIANI**. I’m an Growth Marketing professional (data & AI driven), and passionate about driving revenue growth in tech scale-ups. 
+Hi there! I'm **Safaa EZ-ZIANI**. I’m a Growth Marketing professional (data & AI driven), and passionate about driving revenue growth in tech scale-ups. 
 
 Let's stay in touch!
